@@ -13,7 +13,7 @@
   <Category>Productivity: Tools:</Category>
   <WebUI>http://[IP]:[PORT:5000]</WebUI>
   <TemplateURL/>
-  <Icon>https://i.imgur.com/gXsXrXs.png</Icon>
+  <Icon>https://raw.githubusercontent.com/WaffleMaster22/unraid-templates/main/images/pushnote-icon.png</Icon>
   <ExtraParams/>
   <PostArgs/>
   <CPUset/>
